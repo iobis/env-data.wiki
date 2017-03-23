@@ -24,5 +24,6 @@
 * https://www.bodc.ac.uk/resources/vocabularies/vocabulary_search/
 
 
-## BODCids relevant to OBIS
-* https://github.com/iobis/env-data/blob/master/BODCmeasurementIDsRelevantToOBIS.xlsx
+## BODC IDs relevant to OBIS
+The following file contains BODC P01 (parameters) and P06 (unit) ids which are considered relevant to OBIS  https://github.com/iobis/env-data/blob/master/BODCmeasurementIDsRelevantToOBIS.xlsx
+
