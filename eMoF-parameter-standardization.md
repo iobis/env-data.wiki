@@ -11,7 +11,7 @@
 
 * Sampling instruments: http://vocab.nerc.ac.uk/collection/L22/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=L22
 * Sampling instrument categories: http://vocab.nerc.ac.uk/collection/L05/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=L05
-* Vessels: http://vocab.nerc.ac.uk/collection/C17/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=L05
+* Vessels: http://vocab.nerc.ac.uk/collection/C17/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=C17
 * Lifestage: http://vocab.nerc.ac.uk/collection/S11/current/
 * DOI of papers for methodologies
 
