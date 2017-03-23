@@ -22,3 +22,7 @@
 ## Overview BODC webservice vocabs
 * http://seadatanet.maris2.nl/v_bodc_vocab_v2/welcome.asp
 * https://www.bodc.ac.uk/resources/vocabularies/vocabulary_search/
+
+
+## BODCids relevant to OBIS
+* https://github.com/iobis/env-data/blob/master/BODCmeasurementIDsRelevantToOBIS.xlsx
