@@ -1,0 +1,31 @@
+OBIS-ENV-DATA identified three types of information that will be supported by the new eMoF Extension: (i) information related to sampling method and sampling effort; (ii) measurements linked to a biological occurrence and (iii) environmental measurements. Each of these will be described using a descriptive text string (measurementType); a value (measurementValue) using either a text string for facts or a numeric value for measurements; and, in the case of measurements, a unit expression (measurementUnit). These fields are completely unconstrained and can be populated with free text annotation. While free text offers the advantage of capturing complex and as yet unclassified information, the inevitable semantic heterogeneity (e.g. of spelling or wording) becomes a major challenge for effective data integration and analysis.
+Standardization of descriptive terms that capture important observations and metadata elements is being addressed through the addition of three new terms: **measurementTypeID**, **measurementValueID **and **measurementUnitID**. 
+These fields will be populated using controlled vocabularies referenced using Unique Resource Identifiers (URIs). Links to recommended vocabularies for these URI's are provided.
+
+## MeasurementtypeID
+
+* Parameters: http://vocab.nerc.ac.uk/collection/P01/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=P01
+* Sampling descriptors: http://vocab.nerc.ac.uk/collection/Q01/current
+* Maybe http://vocab.nerc.ac.uk/collection/P35/current/ ?
+
+
+## MeasurementValueID
+* Sampling instruments: http://vocab.nerc.ac.uk/collection/L22/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=L22
+* Sampling instrument categories: http://vocab.nerc.ac.uk/collection/L05/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=L05
+* Vessels: http://vocab.nerc.ac.uk/collection/C17/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=C17
+* DOI of papers for methodologies
+
+* Lifestage: http://vocab.nerc.ac.uk/collection/S11/current/ (if lifestage is moved to the eMoF: see- https://github.com/iobis/env-data/issues/2)
+
+## MeasurementUnitID
+
+* Units: http://vocab.nerc.ac.uk/collection/P06/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=P06
+
+## Overview BODC webservice vocabs
+* http://seadatanet.maris2.nl/v_bodc_vocab_v2/welcome.asp
+* https://www.bodc.ac.uk/resources/vocabularies/vocabulary_search/
+
+
+## BODC IDs relevant to OBIS
+The following file contains BODC P01 (parameters) and P06 (unit) ids which are considered relevant to OBIS  https://github.com/iobis/env-data/blob/master/BODCmeasurementIDsRelevantToOBIS.xlsx?raw=true
+
