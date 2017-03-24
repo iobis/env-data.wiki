@@ -1,6 +1,6 @@
 OBIS-ENV-DATA identified three types of information that will be supported by the new eMoF Extension: (i) information related to sampling method and sampling effort; (ii) measurements linked to a biological occurrence and (iii) environmental measurements. Each of these will be described using a descriptive text string (measurementType); a value (measurementValue) using either a text string for facts or a numeric value for measurements; and, in the case of measurements, a unit expression (measurementUnit). These fields are completely unconstrained and can be populated with free text annotation. While free text offers the advantage of capturing complex and as yet unclassified information, the inevitable semantic heterogeneity (e.g. of spelling or wording) becomes a major challenge for effective data integration and analysis.
 Standardization of descriptive terms that capture important observations and metadata elements is being addressed through the addition of three new terms: **measurementTypeID**, **measurementValueID** and **measurementUnitID**. 
-These fields will be populated using controlled vocabularies referenced using Unique Resource Identifiers (URIs). Links to recommended vocabularies for these URI's are provided.
+These fields will be populated using controlled vocabularies referenced using Unique Resource Identifiers (URIs). Links to recommended vocabularies for these URI's are provided below:
 
 ## MeasurementtypeID
 
