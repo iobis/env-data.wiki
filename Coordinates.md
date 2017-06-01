@@ -1,2 +1,2 @@
-# Does OBIS support other geodeticDatum than WGS84?
+## Does OBIS support other geodeticDatums than WGS84?
 No, if a dataset was submitted to you in a different datum, you will need to convert the coordinates to WGS84. The DwC field `geodeticDatum` should always contain EPSG:4326
