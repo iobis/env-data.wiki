@@ -12,8 +12,7 @@ These fields will be populated using controlled vocabularies referenced using Un
 ## MeasurementValueID
 * Sampling instruments: http://vocab.nerc.ac.uk/collection/L22/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=L22
 * Sampling instrument categories: http://vocab.nerc.ac.uk/collection/L05/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=L05
-* Vessels: http://vocab.nerc.ac.uk/collection/C17/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=C17
-* + The platform vocabulary is managed by ICES at http://vocab.ices.dk/Request/Login.aspx and synced with the BODC C17 vocab. 
+* Vessels: http://vocab.nerc.ac.uk/collection/C17/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=C17 + The platform vocabulary is managed by ICES at http://vocab.ices.dk/Request/Login.aspx and synced with the BODC C17 vocab. 
 * DOI of papers for methodologies
 
 * Lifestage: http://vocab.nerc.ac.uk/collection/S11/current/ (if lifestage is moved to the eMoF: see- https://github.com/iobis/env-data/issues/2)
