@@ -17,6 +17,7 @@ These fields will be populated using controlled vocabularies referenced using Un
 * DOI of papers for methodologies
 
 * Lifestage: http://vocab.nerc.ac.uk/collection/S11/current/ (if lifestage is moved to the eMoF: see- https://github.com/iobis/env-data/issues/2)
+    + This vocabulary is managed by BODC, if it's impossible for you to map a life stage from your dataset, BODC can add a term
 
 ## MeasurementUnitID
 
