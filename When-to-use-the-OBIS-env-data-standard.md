@@ -11,5 +11,5 @@ Event Core should be used in combination with the Occurrence Extension and the e
 * No abiotic measurements are taken or provided.
 * This is often the case for museum collections, citations of occurrences from literature, individual sightings.
 
-Datasets formatted in Occurrence Core, should use the eMoF to record any abundances, biomasses, and other biotic measurements or facts which may be present.
+Datasets formatted in Occurrence Core, should use the eMoF to record any abundances, biomasses, and other biotic measurements or facts.
 
