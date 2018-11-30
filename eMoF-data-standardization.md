@@ -4,13 +4,20 @@ These fields will be populated using controlled vocabularies referenced using Un
 
 ## MeasurementtypeID
 
-* Parameters: http://vocab.nerc.ac.uk/collection/P01/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=P01
+* Parameters: http://vocab.nerc.ac.uk/collection/P01/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=P01 or http://seadatanet.maris2.nl/bandit/browse_step.php To get an overview of all biological terms use: http://seadatanet.maris2.nl/bandit/browse_step.php?&step=009BE007117 
+
 * Sampling descriptors: http://vocab.nerc.ac.uk/collection/Q01/current
 * Maybe http://vocab.nerc.ac.uk/collection/P35/current/ ?
+
+Creation of new biological terms and sampling descriptors: submit an issue here https://github.com/iobis/vocab/issues
+Curation of new abiotic terms: submit an issue here: https://github.com/nvs-vocabs/P01
 
 
 ## MeasurementValueID
 * Sampling instruments: http://vocab.nerc.ac.uk/collection/L22/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=L22
+
+Curation of new instruments: submit an issue here: https://github.com/nvs-vocabs/L22
+
 * Sampling instrument categories: http://vocab.nerc.ac.uk/collection/L05/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=L05
 * Vessels: http://vocab.nerc.ac.uk/collection/C17/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=C17
     + This platform vocabulary is managed by ICES at http://vocab.ices.dk/Request/Login.aspx and synced with the BODC C17 vocabulary. 
@@ -22,6 +29,8 @@ These fields will be populated using controlled vocabularies referenced using Un
 ## MeasurementUnitID
 
 * Units: http://vocab.nerc.ac.uk/collection/P06/current or http://seadatanet.maris2.nl/v_bodc_vocab_v2/search.asp?lib=P06
+
+Curation of new instruments: submit an issue here: https://github.com/nvs-vocabs/P06
 
 ## Overview BODC webservice vocabs
 * http://seadatanet.maris2.nl/v_bodc_vocab_v2/welcome.asp
